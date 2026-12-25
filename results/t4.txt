@@ -1,0 +1,272 @@
+name, driver_version, clocks.max.sm [MHz], clocks.max.memory [MHz], ecc.mode.current, power.limit [W]
+Tesla T4, 580.82.07, 1590 MHz, 5001 MHz, Enabled, 70.00 W
+
+=== tg119, block 128 ===
+Matrix: 3597681 x 418, 5731399 nonzeros, 311662 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 70 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              1.72e-15    PASS, repeatable
+cusparse-alg2              1.72e-15    PASS, repeatable
+cusparse-alg1-fp32         2.87e-07    PASS, repeatable
+cusparse-compact-alg1      1.72e-15    PASS, repeatable
+cusparse-compact-alg2      1.72e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 2.87e-07    PASS, repeatable
+liu2021                    1.60e-15    PASS, same bits as liu2021
+liu2021-idx16              1.60e-15    PASS, same bits as liu2021
+packed-idx32               1.60e-15    PASS, same bits as liu2021
+packed-idx16               1.60e-15    PASS, same bits as liu2021
+packed-idx16-int           1.60e-15    PASS, same bits as liu2021
+dandelion-no-int           1.60e-15    PASS, repeatable
+dandelion                  1.60e-15    PASS, repeatable
+dandelion-16-steps         1.60e-15    PASS, repeatable
+dandelion-idx32            1.60e-15    PASS, repeatable
+diagnostic-packed-fp32     2.26e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.73e-07    PASS, repeatable
+
+Threads per block: 128, timed runs: 1000, read bandwidth: 280.1 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                  0.8868     0.8689     12.9     89.0     36%    2.20x
+cusparse-alg2                  0.6329     0.6142     18.1     89.0     50%    3.08x
+cusparse-alg1-fp32             0.5181     0.5109     22.1     74.6     51%    3.77x
+cusparse-compact-alg1          0.2903     0.2785     39.5     49.6     61%    6.72x
+cusparse-compact-alg2          0.3927     0.3731     29.2     49.6     45%    4.97x
+cusparse-compact-alg1-fp32     0.1947     0.1914     58.9     48.3     89%   10.02x
+liu2021                        1.9516     1.9199      5.9     51.3      9%    1.00x
+liu2021-idx16                  1.9375     1.9064      5.9     39.8      7%    1.01x
+packed-idx32                   0.7754     0.7105     14.8     39.4     18%    2.52x
+packed-idx16                   0.7741     0.7463     14.8     27.9     13%    2.52x
+packed-idx16-int               0.6659     0.6060     17.2     27.9     15%    2.93x
+dandelion-no-int               0.2363     0.2294     48.5     27.9     42%    8.26x
+dandelion                      0.1992     0.1952     57.5     27.9     50%    9.80x
+dandelion-16-steps             0.2070     0.2008     55.4     27.9     48%    9.43x
+dandelion-idx32                0.2547     0.2502     45.0     39.4     55%    7.66x
+diagnostic-packed-fp32         0.4421     0.4322     25.9     27.9     23%    4.41x
+diagnostic-grouped-fp32        0.1885     0.1850     60.8     27.9     53%   10.35x
+
+=== tg119, block 512 ===
+Matrix: 3597681 x 418, 5731399 nonzeros, 311662 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 69 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              1.72e-15    PASS, repeatable
+cusparse-alg2              1.72e-15    PASS, repeatable
+cusparse-alg1-fp32         2.87e-07    PASS, repeatable
+cusparse-compact-alg1      1.72e-15    PASS, repeatable
+cusparse-compact-alg2      1.72e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 2.87e-07    PASS, repeatable
+liu2021                    1.60e-15    PASS, same bits as liu2021
+liu2021-idx16              1.60e-15    PASS, same bits as liu2021
+packed-idx32               1.60e-15    PASS, same bits as liu2021
+packed-idx16               1.60e-15    PASS, same bits as liu2021
+packed-idx16-int           1.60e-15    PASS, same bits as liu2021
+dandelion-no-int           1.60e-15    PASS, repeatable
+dandelion                  1.60e-15    PASS, repeatable
+dandelion-16-steps         1.60e-15    PASS, repeatable
+dandelion-idx32            1.60e-15    PASS, repeatable
+diagnostic-packed-fp32     2.26e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.73e-07    PASS, repeatable
+
+Threads per block: 512, timed runs: 1000, read bandwidth: 280.2 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                  0.8860     0.8706     12.9     89.0     36%    2.53x
+cusparse-alg2                  0.6410     0.6142     17.9     89.0     50%    3.50x
+cusparse-alg1-fp32             0.5220     0.5147     22.0     74.6     51%    4.30x
+cusparse-compact-alg1          0.2970     0.2826     38.6     49.6     60%    7.55x
+cusparse-compact-alg2          0.3980     0.3395     28.8     49.6     44%    5.63x
+cusparse-compact-alg1-fp32     0.1956     0.1925     58.6     48.3     88%   11.46x
+liu2021                        2.2422     2.2209      5.1     51.3      8%    1.00x
+liu2021-idx16                  2.2084     2.1996      5.2     39.8      6%    1.02x
+packed-idx32                   0.8049     0.7352     14.2     39.4     17%    2.79x
+packed-idx16                   0.8048     0.7806     14.2     27.9     12%    2.79x
+packed-idx16-int               0.7059     0.6745     16.2     27.9     14%    3.18x
+dandelion-no-int               0.2495     0.2437     45.9     27.9     40%    8.99x
+dandelion                      0.2109     0.2065     54.3     27.9     47%   10.63x
+dandelion-16-steps             0.2215     0.2141     51.7     27.9     45%   10.12x
+dandelion-idx32                0.2662     0.2601     43.1     39.4     53%    8.42x
+diagnostic-packed-fp32         0.4637     0.4546     24.7     27.9     21%    4.84x
+diagnostic-grouped-fp32        0.1925     0.1882     59.5     27.9     52%   11.65x
+
+=== prostate20, block 128 ===
+Matrix: 3047040 x 2834, 47473395 nonzeros, 504447 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 344 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              3.36e-15    PASS, NOT repeatable
+cusparse-alg2              3.18e-15    PASS, repeatable
+cusparse-alg1-fp32         2.62e-07    PASS, NOT repeatable
+cusparse-compact-alg1      3.36e-15    PASS, NOT repeatable
+cusparse-compact-alg2      3.18e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 2.62e-07    PASS, NOT repeatable
+liu2021                    3.23e-15    PASS, same bits as liu2021
+liu2021-idx16              3.23e-15    PASS, same bits as liu2021
+packed-idx32               3.23e-15    PASS, same bits as liu2021
+packed-idx16               3.23e-15    PASS, same bits as liu2021
+packed-idx16-int           3.23e-15    PASS, same bits as liu2021
+dandelion-no-int           3.23e-15    PASS, repeatable
+dandelion                  3.23e-15    PASS, repeatable
+dandelion-16-steps         3.23e-15    PASS, repeatable
+dandelion-idx32            3.23e-15    PASS, repeatable
+diagnostic-packed-fp32     2.08e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.34e-07    PASS, repeatable
+
+Threads per block: 128, timed runs: 1000, read bandwidth: 279.9 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                  3.2029     3.0476     29.6    416.4     46%    1.03x
+cusparse-alg2                  3.3900     3.2563     28.0    416.4     44%    0.97x
+cusparse-alg1-fp32             1.9889     1.9652     47.7    404.2     73%    1.65x
+cusparse-compact-alg1          2.7862     2.5559     34.1    385.9     49%    1.18x
+cusparse-compact-alg2          3.1437     2.9900     30.2    385.9     44%    1.05x
+cusparse-compact-alg1-fp32     1.5714     1.5585     60.4    383.8     87%    2.09x
+liu2021                        3.2855     3.1580     28.9    301.1     33%    1.00x
+liu2021-idx16                  3.2031     3.1024     29.6    206.1     23%    1.03x
+packed-idx32                   2.5011     2.3716     38.0    292.9     42%    1.31x
+packed-idx16                   2.4203     2.3255     39.2    198.0     29%    1.36x
+packed-idx16-int               1.9611     1.8124     48.4    198.0     36%    1.68x
+dandelion-no-int               1.7683     1.6097     53.7    198.0     40%    1.86x
+dandelion                      1.3863     1.2204     68.5    198.0     51%    2.37x
+dandelion-16-steps             1.3599     1.2544     69.8    198.0     52%    2.42x
+dandelion-idx32                1.6398     1.6061     57.9    292.9     64%    2.00x
+diagnostic-packed-fp32         1.3060     1.2567     72.7    198.0     54%    2.52x
+diagnostic-grouped-fp32        1.1179     1.0933     84.9    198.0     63%    2.94x
+
+=== prostate20, block 512 ===
+Matrix: 3047040 x 2834, 47473395 nonzeros, 504447 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 359 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              3.36e-15    PASS, NOT repeatable
+cusparse-alg2              3.18e-15    PASS, repeatable
+cusparse-alg1-fp32         2.62e-07    PASS, NOT repeatable
+cusparse-compact-alg1      3.36e-15    PASS, NOT repeatable
+cusparse-compact-alg2      3.18e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 2.62e-07    PASS, NOT repeatable
+liu2021                    3.23e-15    PASS, same bits as liu2021
+liu2021-idx16              3.23e-15    PASS, same bits as liu2021
+packed-idx32               3.23e-15    PASS, same bits as liu2021
+packed-idx16               3.23e-15    PASS, same bits as liu2021
+packed-idx16-int           3.23e-15    PASS, same bits as liu2021
+dandelion-no-int           3.23e-15    PASS, repeatable
+dandelion                  3.23e-15    PASS, repeatable
+dandelion-16-steps         3.23e-15    PASS, repeatable
+dandelion-idx32            3.23e-15    PASS, repeatable
+diagnostic-packed-fp32     2.08e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.34e-07    PASS, repeatable
+
+Threads per block: 512, timed runs: 1000, read bandwidth: 280.1 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                  3.4074     3.1520     27.9    416.4     44%    1.12x
+cusparse-alg2                  3.6680     3.4397     25.9    416.4     41%    1.04x
+cusparse-alg1-fp32             2.0256     1.9822     46.9    404.2     71%    1.88x
+cusparse-compact-alg1          3.0392     2.8476     31.2    385.9     45%    1.25x
+cusparse-compact-alg2          3.4471     3.2116     27.5    385.9     40%    1.10x
+cusparse-compact-alg1-fp32     1.6723     1.5631     56.8    383.8     82%    2.27x
+liu2021                        3.7997     3.6530     25.0    301.1     28%    1.00x
+liu2021-idx16                  3.6883     3.5392     25.7    206.1     20%    1.03x
+packed-idx32                   2.8020     2.6406     33.9    292.9     37%    1.36x
+packed-idx16                   2.6422     2.5231     35.9    198.0     27%    1.44x
+packed-idx16-int               2.2552     2.1227     42.1    198.0     31%    1.68x
+dandelion-no-int               1.9485     1.8430     48.7    198.0     36%    1.95x
+dandelion                      1.5506     1.3973     61.2    198.0     46%    2.45x
+dandelion-16-steps             1.5142     1.4216     62.7    198.0     47%    2.51x
+dandelion-idx32                1.7754     1.7044     53.5    292.9     59%    2.14x
+diagnostic-packed-fp32         1.4525     1.3830     65.4    198.0     49%    2.62x
+diagnostic-grouped-fp32        1.1941     1.1472     79.5    198.0     59%    3.18x
+
+=== liver, block 128 ===
+Matrix: 7910952 x 3678, 104164216 nonzeros, 964162 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 1031 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              5.05e-15    PASS, NOT repeatable
+cusparse-alg2              4.92e-15    PASS, repeatable
+cusparse-alg1-fp32         3.31e-07    PASS, NOT repeatable
+cusparse-compact-alg1      5.05e-15    PASS, NOT repeatable
+cusparse-compact-alg2      4.92e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 3.31e-07    PASS, NOT repeatable
+liu2021                    5.05e-15    PASS, same bits as liu2021
+liu2021-idx16              5.05e-15    PASS, same bits as liu2021
+packed-idx32               5.05e-15    PASS, same bits as liu2021
+packed-idx16               5.05e-15    PASS, same bits as liu2021
+packed-idx16-int           5.05e-15    PASS, same bits as liu2021
+dandelion-no-int           5.05e-15    PASS, repeatable
+dandelion                  5.05e-15    PASS, repeatable
+dandelion-16-steps         5.05e-15    PASS, repeatable
+dandelion-idx32            5.05e-15    PASS, repeatable
+diagnostic-packed-fp32     2.24e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.46e-07    PASS, repeatable
+
+Threads per block: 128, timed runs: 1000, read bandwidth: 279.8 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                 10.2992     9.8608     20.2    928.3     32%    0.75x
+cusparse-alg2                  8.5094     8.2023     24.5    928.3     39%    0.91x
+cusparse-alg1-fp32             5.5477     5.4395     37.6    896.6     58%    1.40x
+cusparse-compact-alg1          6.4926     6.1358     32.1    844.9     47%    1.19x
+cusparse-compact-alg2          7.3444     6.9329     28.4    844.9     41%    1.06x
+cusparse-compact-alg1-fp32     3.8502     3.5062     54.1    841.0     78%    2.01x
+liu2021                        7.7531     7.5305     26.9    664.4     31%    1.00x
+liu2021-idx16                  7.5613     7.4117     27.6    456.0     22%    1.03x
+packed-idx32                   5.4774     5.3080     38.0    640.4     42%    1.42x
+packed-idx16                   5.2788     4.9543     39.5    432.1     29%    1.47x
+packed-idx16-int               4.3017     4.1002     48.4    432.1     36%    1.80x
+dandelion-no-int               3.9119     3.4735     53.3    432.1     39%    1.98x
+dandelion                      3.2932     2.9553     63.3    432.1     47%    2.35x
+dandelion-16-steps             3.2995     2.7914     63.1    432.1     47%    2.35x
+dandelion-idx32                3.6629     3.5367     56.9    640.4     62%    2.12x
+diagnostic-packed-fp32         2.9370     2.8775     70.9    432.1     53%    2.64x
+diagnostic-grouped-fp32        2.4449     2.3757     85.2    432.1     63%    3.17x
+
+=== liver, block 512 ===
+Matrix: 7910952 x 3678, 104164216 nonzeros, 964162 non-empty rows
+GPU: Tesla T4, ECC on
+Built with CUDA 13.0.88, cuSPARSE 12.6.3
+Sorting the rows: 743 ms on one CPU thread, once per matrix
+
+Version                    Max error   Result
+cusparse-alg1              5.05e-15    PASS, NOT repeatable
+cusparse-alg2              4.92e-15    PASS, repeatable
+cusparse-alg1-fp32         3.31e-07    PASS, NOT repeatable
+cusparse-compact-alg1      5.05e-15    PASS, NOT repeatable
+cusparse-compact-alg2      4.92e-15    PASS, repeatable
+cusparse-compact-alg1-fp32 3.31e-07    PASS, NOT repeatable
+liu2021                    5.05e-15    PASS, same bits as liu2021
+liu2021-idx16              5.05e-15    PASS, same bits as liu2021
+packed-idx32               5.05e-15    PASS, same bits as liu2021
+packed-idx16               5.05e-15    PASS, same bits as liu2021
+packed-idx16-int           5.05e-15    PASS, same bits as liu2021
+dandelion-no-int           5.05e-15    PASS, repeatable
+dandelion                  5.05e-15    PASS, repeatable
+dandelion-16-steps         5.05e-15    PASS, repeatable
+dandelion-idx32            5.05e-15    PASS, repeatable
+diagnostic-packed-fp32     2.24e-07    PASS, repeatable
+diagnostic-grouped-fp32    2.46e-07    PASS, repeatable
+
+Threads per block: 512, timed runs: 1000, read bandwidth: 280.6 GB/s
+Version                     median ms     min ms   GFLOPS       MB  % read   vs liu
+cusparse-alg1                 10.3222     9.8202     20.2    928.3     32%    0.81x
+cusparse-alg2                  8.5302     8.1832     24.4    928.3     39%    0.99x
+cusparse-alg1-fp32             5.5498     5.4437     37.5    896.6     58%    1.52x
+cusparse-compact-alg1          6.5016     6.2738     32.0    844.9     46%    1.29x
+cusparse-compact-alg2          7.3482     7.0198     28.4    844.9     41%    1.14x
+cusparse-compact-alg1-fp32     3.8537     3.5164     54.1    841.0     78%    2.18x
+liu2021                        8.4111     8.2515     24.8    664.4     28%    1.00x
+liu2021-idx16                  8.2304     8.0640     25.3    456.0     20%    1.02x
+packed-idx32                   5.5972     5.3760     37.2    640.4     41%    1.50x
+packed-idx16                   5.3660     5.1303     38.8    432.1     29%    1.57x
+packed-idx16-int               4.4872     4.3586     46.4    432.1     34%    1.87x
+dandelion-no-int               3.9363     3.7166     52.9    432.1     39%    2.14x
+dandelion                      3.2564     3.0126     64.0    432.1     47%    2.58x
+dandelion-16-steps             3.2620     3.0655     63.9    432.1     47%    2.58x
+dandelion-idx32                3.6806     3.5731     56.6    640.4     62%    2.29x
+diagnostic-packed-fp32         3.0300     2.9058     68.8    432.1     51%    2.78x
+diagnostic-grouped-fp32        2.4871     2.4169     83.8    432.1     62%    3.38x
